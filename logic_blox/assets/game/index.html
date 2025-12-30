@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloxorz - Ultimate Clone</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="webgl-canvas"></canvas>
+        <div id="ui-layer">
+            <div class="hud-top">
+                <div class="hud-box">
+                    <span class="label">LEVEL</span>
+                    <span id="level-display" class="value">01</span>
+                </div>
+                <div class="hud-box">
+                    <span class="label">MOVES</span>
+                    <span id="moves-display" class="value">0</span>
+                </div>
+            </div>
+
+            <div id="message-container" class="hidden">
+                <h2 id="message-text">LEVEL COMPLETE</h2>
+                <p id="message-subtext">Well done, Adept!</p>
+                <button id="next-level-btn" class="action-btn">NEXT LEVEL</button>
+            </div>
+
+            <!-- Mobile Controls -->
+            <div id="mobile-controls">
+                <div class="d-pad">
+                    <button class="d-btn up" data-dir="UP">▲</button>
+                    <div class="d-row">
+                        <button class="d-btn left" data-dir="LEFT">◀</button>
+                        <button class="d-btn right" data-dir="RIGHT">▶</button>
+                    </div>
+                    <button class="d-btn down" data-dir="DOWN">▼</button>
+                </div>
+                <button id="reset-btn-mobile" class="action-btn">↺</button>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>
